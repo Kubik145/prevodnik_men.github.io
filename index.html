@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Převodník měn</title>
+    <link rel="stylesheet" href="meny3.css">
+    <link rel="icon" href="penize.png">
+</head>
+<body>
+
+<header>
+    <h1>Převodník měn</h1>
+    <nav>
+        <a href="index.html">Domů</a>
+        <a href="meny2.html">Informace</a>
+        <a href="3.html">Kontakt</a>
+    </nav>
+</header>
+
+<main>
+    <div class="box">
+        <h2>Převod měn</h2>
+        <form id="formular">
+            <label><strong>Částka:</strong></label>
+            <input type="number" id="castka">
+
+            <label><strong>Z měny:</strong></label>
+            <select id="menaOdkud">
+                <option value="CZK">CZK - Česká koruna</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="USD">USD - Americký dolar</option>
+                <option value="GBP">GBP - Britská libra</option>
+                <option value="PLN">PLN - Polský zlotý</option>
+                <option value="HUF">HUF - Maďarský forint</option>
+                <option value="CHF">CHF - Švýcarský frank</option>
+                <option value="JPY">JPY - Japonský jen</option>
+                <option value="CNY">CNY - Čínský jüan</option>
+                <option value="SEK">SEK - Švédská koruna</option>
+                <option value="NOK">NOK - Norská koruna</option>
+                <option value="DKK">DKK - Dánská koruna</option>
+                <option value="CAD">CAD - Kanadský dolar</option>
+                <option value="AUD">AUD - Australský dolar</option>
+                <option value="NZD">NZD - Novozélandský dolar</option>
+                <option value="TRY">TRY - Turecká lira</option>
+                <option value="UAH">UAH - Ukrajinská hřivna</option>
+                <option value="RON">RON - Rumunský leu</option>
+                <option value="BGN">BGN - Bulharský lev</option>
+                <option value="INR">INR - Indická rupie</option>
+            </select>
+
+            <label><strong>Na měnu:</strong></label>
+            <select id="menaKam">
+                <option value="CZK">CZK - Česká koruna</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="USD">USD - Americký dolar</option>
+                <option value="GBP">GBP - Britská libra</option>
+                <option value="PLN">PLN - Polský zlotý</option>
+                <option value="HUF">HUF - Maďarský forint</option>
+                <option value="CHF">CHF - Švýcarský frank</option>
+                <option value="JPY">JPY - Japonský jen</option>
+                <option value="CNY">CNY - Čínský jüan</option>
+                <option value="SEK">SEK - Švédská koruna</option>
+                <option value="NOK">NOK - Norská koruna</option>
+                <option value="DKK">DKK - Dánská koruna</option>
+                <option value="CAD">CAD - Kanadský dolar</option>
+                <option value="AUD">AUD - Australský dolar</option>
+                <option value="NZD">NZD - Novozélandský dolar</option>
+                <option value="TRY">TRY - Turecká lira</option>
+                <option value="UAH">UAH - Ukrajinská hřivna</option>
+                <option value="RON">RON - Rumunský leu</option>
+                <option value="BGN">BGN - Bulharský lev</option>
+                <option value="INR">INR - Indická rupie</option>
+            </select>
+
+            <button type="submit">Převést</button>
+        </form>
+
+        <p id="vysledek"></p>
+        <p id="datum">Dnešní datum: 22. 5. 2026</p>
+    </div>
+</main>
+
+<footer>
+    <p>Školní projekt 2026</p>
+</footer>
+
+<script src="meny4.js"></script>
+</body>
+</html>
